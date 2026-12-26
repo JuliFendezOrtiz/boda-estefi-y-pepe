@@ -59,3 +59,11 @@ main>section:not(.hero):not(.closing)::after{background:#dfb9c3}
 .hero{background-color:#593b46}
 .hero>div{background:rgba(65,35,48,.48);border-color:rgba(255,239,243,.55)}
 .hero hr{border-top-color:#f0c4ce}
+
+/* Cuenta atrás en la sección final */
+.closing .countdown{display:flex;justify-content:center;gap:clamp(10px,3vw,28px);margin:28px auto 12px;max-width:620px}
+.closing .countdown>div{display:flex;flex-direction:column;align-items:center;justify-content:center;min-width:76px;padding:14px 12px;border:1px solid rgba(255,255,255,.36);border-radius:14px;background:rgba(255,255,255,.10);backdrop-filter:blur(3px)}
+.closing .countdown strong{font-family:inherit;font-size:clamp(30px,6vw,48px);font-weight:600;line-height:1.1;font-variant-numeric:tabular-nums;color:#fff}
+.closing .countdown span{margin-top:7px;font-size:10px;letter-spacing:.14em;color:#f5dfe5}
+.closing .countdown-date{font-size:12px;letter-spacing:.08em;color:#f5dfe5}
+@media(max-width:420px){.closing .countdown{gap:7px}.closing .countdown>div{min-width:0;flex:1;padding:12px 5px}.closing .countdown span{font-size:8px;letter-spacing:.08em}}
