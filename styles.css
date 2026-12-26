@@ -2,3 +2,28 @@
 /* Portada: fotografía en blanco y negro de Estefi y Pepe. */
 .hero{background-color:#29352e;background-image:linear-gradient(110deg,rgba(29,48,43,.48),rgba(29,48,43,.12)),url("./assets/pareja-blanco-negro.jpg");background-position:center center;background-size:cover;background-repeat:no-repeat;}
 @media(max-width:700px){.hero{background-position:center center;}}
+
+/* Ajustes de ritmo visual, separadores y legibilidad de portada. */
+.section,.photo-story,.intimate,.planning,.details,.rsvp-section{position:relative}
+.section{padding-top:66px;padding-bottom:66px}
+.photo-story{padding:62px 24px 68px}
+.intimate{padding:62px 24px}
+.details{padding:62px 24px}
+.rsvp-section{padding:68px 24px}
+.photo-intro{margin-bottom:26px}
+.photo-grid{gap:14px}
+main>section:not(.hero):not(.closing)::after{content:"";display:block;width:min(110px,22%);height:1px;background:var(--line);position:absolute;bottom:0;left:50%;transform:translateX(-50%)}
+.hero{background-image:linear-gradient(110deg,rgba(10,20,17,.78),rgba(10,20,17,.48)),url("./assets/pareja-blanco-negro.jpg");}
+.hero>div{padding:34px 42px;background:rgba(15,27,22,.34);border:1px solid rgba(255,255,255,.32);box-shadow:0 12px 50px rgba(0,0,0,.18);backdrop-filter:blur(2px);text-shadow:0 2px 12px rgba(0,0,0,.65)}
+.hero .eyebrow{color:#fff;text-shadow:0 2px 8px #000}
+.hero h1{color:#fff;text-shadow:0 4px 22px rgba(0,0,0,.75)}
+.hero .names,.hero-note{color:#fff;text-shadow:0 2px 10px #000}
+.hero hr{border-top-color:#fff}
+@media(max-width:700px){
+ .section{padding:52px 22px}
+ .photo-story{padding:50px 16px 58px}
+ .intimate,.details{padding:52px 20px}
+ .rsvp-section{padding:55px 18px}
+ .hero>div{padding:26px 18px;width:calc(100% - 48px)}
+ .hero h1{font-size:clamp(68px,17vw,100px)}
+}
