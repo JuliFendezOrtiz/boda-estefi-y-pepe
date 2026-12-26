@@ -1,3 +1,9 @@
 
 .event-date{font:500 21px var(--serif);color:var(--green);letter-spacing:.04em;margin:-18px 0 34px}
 @media(max-width:700px){.event-date{font-size:19px;margin:-12px 0 28px}}
+
+/* Identidad visual: icono de Estefi y Pepe en cabecera y pie. */
+.logo{display:inline-flex;align-items:center;justify-content:center;line-height:0}
+.logo img{display:block;width:46px;height:46px;object-fit:contain;border-radius:50%}
+footer .logo img{width:42px;height:42px}
+@media(max-width:700px){header .logo img{width:40px;height:40px}}
